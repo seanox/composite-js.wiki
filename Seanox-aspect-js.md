@@ -1,4 +1,4 @@
-__Please use the Markdown documentation.__
+__Please use the Markdown documentation.__  
 This is easier to maintain as it is a part of the sources.
 
 * [DE Getting Started](https://github.com/seanox/aspect-js/blob/master/manual/de/introduction.md)
